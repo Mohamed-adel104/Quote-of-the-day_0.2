@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote of the day</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container-fluid bg-black vh-100">
+        <div class="iner text-center ">
+            <h1 class="fa-5x mb-5">Quote of the Day</h1>
+            <p class="fs-1 mb-5">Press the button below to recieve a random quote!</p>
+            <button id="btn" onclick="quoteIngen()" class="btn btn-outline-info rounded-5 fa-3x ">New Quote</button>
+            <div class="quote-holder p-5 w-50 bg-dark rounded-5 mx-auto m-5 d-flex flex-column justify-content-center align-items-center">
+                <p id="quote" class="fa-2x fst-italic"> </p>
+                <p id="quote-author" class="fa-xl mt-3"></p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>
